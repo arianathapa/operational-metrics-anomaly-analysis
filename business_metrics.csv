@@ -1,0 +1,11 @@
+date,metric,department,value
+2025-01-01,orders,Sales,120
+2025-01-02,orders,Sales,118
+2025-01-03,orders,Sales,125
+2025-01-04,orders,Sales,90
+2025-01-05,orders,Sales,130
+2025-01-01,refunds,Support,5
+2025-01-02,refunds,Support,6
+2025-01-03,refunds,Support,5
+2025-01-04,refunds,Support,14
+2025-01-05,refunds,Support,6
